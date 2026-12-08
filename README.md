@@ -80,4 +80,5 @@ The model is built around **account**. Three fact tables (loan, order, transacti
 - `images/`: page and data model screenshots
 
 **Data:** Berka Dataset, PKDD'99 Discovery Challenge
-**Author:** Shatayu Roy
+
+**Author:** Shatayu Roy · [LinkedIn](https://www.linkedin.com/in/shatayu-roy) · [GitHub](https://github.com/shatayuroy77-netizen)
