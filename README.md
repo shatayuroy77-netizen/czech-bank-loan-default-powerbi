@@ -23,8 +23,18 @@ A 4-page Power BI report built from stakeholder briefs, using the real, anonymis
 | Customer Profile | Product & Marketing Manager | Which customers to target with loan offers |
 | Early Warning | Head of Operations | Which accounts to put on a call watchlist, and what sign should trigger it |
 
+## Dashboard pages
+
+**Risk Drivers**: for the Chief Risk Officer
+
 ![Risk Drivers](images/2_risk_drivers.png)
+
+**Customer Profile**: for the Product & Marketing Manager
+
 ![Customer Profile](images/3_customer_profile.png)
+
+**Early Warning**: for the Head of Operations
+
 ![Early Warning](images/4_early_warning.png)
 
 ## Checks that changed the story
