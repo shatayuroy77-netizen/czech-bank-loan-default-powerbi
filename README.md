@@ -39,6 +39,7 @@ A 4-page Power BI report built from stakeholder briefs, using the real, anonymis
 
 ## Checks that changed the story
 
+- **Young loans.** 1998 showed only 2.5% default, but most of those loans were still new and had not had time to go bad. I treated 1998 as incomplete rather than as an improvement.
 - **Penalty timing.** Counting every penalty showed a 135× risk, but most penalties came *after* the loan went bad, so they were a result, not a warning. I compared each penalty date with the loan date and kept only penalties before the loan.
 - **Account growth.** Money moving in and out rose steadily, but the number of accounts grew about 4× (1993–1997). The growth came from more customers, not bigger spending. A 100% stacked chart confirmed the transaction mix stayed stable from 1994.
 - **Median, not average.** A few rich accounts pulled the average balance about 16% higher, so the typical balance uses the median (33,143 Kč).
@@ -67,6 +68,10 @@ The model is built around **account**. Three fact tables (loan, order, transacti
 - Constant measures for reference lines (bank average, 1.5× red flag)
 - A calculated `Month Start` column for a continuous monthly trend
 
+**Report design**
+- Edit interactions so the year slicer does not cut the trend charts or the watchlist, which need the full picture
+- Data bars on the watchlist, so the riskiest account stands out first
+
 ## What the data can't answer
 
 - Income, job, marital status, complaints and counter wait times are not in the dataset
@@ -76,6 +81,7 @@ The model is built around **account**. Three fact tables (loan, order, transacti
 ## Files
 
 - `Loan Default Risk Analysis_Czech Bank (1993–1998).pbix`: the Power BI report (open in Power BI Desktop, free)
+- `Czech_Bank_Loan_Review.pdf`: all four pages as a PDF, for viewing without Power BI
 - `Stakeholder_Briefs_Czech_Bank.pdf`: the four briefs the pages answer
 - `images/`: page and data model screenshots
 
