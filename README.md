@@ -69,6 +69,8 @@ The model is built around **account**. Three fact tables (loan, order, transacti
 - A calculated `Month Start` column for a continuous monthly trend
 
 **Report design**
+- Each page header states the question it answers, and chart titles state the finding, not just the topic
+- Lines only where categories have a natural order (years, loan size, age); separate groups like region, card type or gender use dots, so no false trend is implied
 - Edit interactions so the year slicer does not cut the trend charts or the watchlist, which need the full picture
 - Data bars on the watchlist, so the riskiest account stands out first
 
